@@ -1,0 +1,1 @@
+cuantos = int(input("cuantos va a crear: "))
