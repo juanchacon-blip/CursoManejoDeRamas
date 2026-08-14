@@ -1,0 +1,1 @@
+nombre = input("Inserte su nombre: ")
